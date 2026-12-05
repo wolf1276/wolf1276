@@ -1,22 +1,46 @@
-# Ahir Sarkar
+<h1 align="center">Hey 👋, I’m Ahir Sarkar</h1>
 
-**Backend & systems development · Rust + TypeScript**
+<div align="center">
+<img src="https://komarev.com/ghpvc/?username=wolf1276&amp;label=Profile%20Views&amp;color=0e75b6&amp;style=flat" alt="Profile views">
+<img src="https://img.shields.io/github/followers/wolf1276?label=Followers&amp;style=flat" alt="GitHub followers">
+</div>
 
-I'm a third-year engineering student at IEM Kolkata. I build backend services and blockchain prototypes, with a focus on how they behave when requests retry, state changes fail, or work runs out of order. I'm currently reading Ethereum and Solana client code to get better at execution, storage, and concurrency.
+<table width="100%" align="center">
+<tr>
+<td align="center" width="50%">
+<img src="https://github-stats-extended.vercel.app/api?username=wolf1276&amp;show_icons=true&amp;include_all_commits=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="GitHub stats for wolf1276" width="100%">
+</td>
+<td align="center" width="50%">
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=wolf1276&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub contribution streak" width="100%">
+</td>
+</tr>
+</table>
 
-## Selected projects
+<h2 align="center">🛠️ Tech Stack</h2>
+<div align="center">
+<img src="https://skillicons.dev/icons?i=rust,ts,js,nodejs,react,nextjs,python,solidity,postgres,mysql,docker,linux,git,github,githubactions,vercel&amp;perline=18" alt="Rust, TypeScript, JavaScript, Node.js, React, Next.js, Python, Solidity, PostgreSQL, MySQL, Docker, Linux, Git, GitHub, GitHub Actions, and Vercel">
+</div>
 
-| Project | What to look at |
-| --- | --- |
-| [Aftertrace](https://github.com/wolf1276/aftertrace) | Data incident investigation prototype in Python. It connects a HydraDB catalog to a synthetic DuckDB warehouse and checks reproducible data invariants. |
-| [Avensdex](https://github.com/wolf1276/avensdex) | Avalanche Fuji exchange prototype. The interesting parts are the deterministic order matcher, signed settlement, and collateral accounting. |
-| [PayGig](https://github.com/wolf1276/doodle-hexafalls) | Solana milestone escrow prototype. The Rust/Anchor programs model gigs, escrow, and on-chain reputation. |
-| [ShadowCompute](https://github.com/wolf1276/shadowcompute) | Prepaid AI credits prototype. The local demo ties together a treasury, a proof service, and a receipt-checked inference gateway. |
-| [ZK Competitor Benchmarking](https://github.com/wolf1276/ZK-Competitor-Benchmarking) | Midnight proof-of-concept for verifying a KPI percentile threshold without exposing the raw metric. |
-| [SignBridge](https://github.com/wolf1276/signbridge) | Local PyTorch prototype for recognizing static ASL letters, with reproducible training, evaluation, and an HTTP demo. |
+<table width="100%" align="center">
+<tr>
+<td align="center" width="75%">
+<h3>📈 Contribution Activity</h3>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=wolf1276&amp;theme=tokyonight" alt="Recent GitHub contribution activity" width="100%">
+</td>
+<td align="center" width="25%">
+<h3>📌 GitHub Overview</h3>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=wolf1276&amp;theme=tokyonight" alt="GitHub profile summary" width="100%">
+</td>
+</tr>
+</table>
 
-## Open source
-
-I wrote a regression test and a Rust fix for a [Monad REVM staking behavior mismatch](https://github.com/category-labs/monad-revm/issues/57): a zero-value delegation to an unknown validator should succeed without changing state. My current focus is tracing transaction execution in [Reth](https://github.com/paradigmxyz/reth) and [Agave](https://github.com/anza-xyz/agave).
-
-[LinkedIn](https://www.linkedin.com/in/ahir-sarkar-290b17345) · [X](https://x.com/d2ahir)
+<table width="100%" align="center">
+<tr>
+<td align="center" width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=wolf1276&amp;theme=tokyonight" alt="Languages by repository" width="100%">
+</td>
+<td align="center" width="50%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=wolf1276&amp;theme=tokyonight" alt="Languages by commit" width="100%">
+</td>
+</tr>
+</table>
